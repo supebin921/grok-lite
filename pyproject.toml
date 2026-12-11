@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-lite"
+version = "0.1.0"
+description = "A lightweight, stdlib-only Python SDK for the xAI Grok API"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "He Bin" }]
+keywords = ["grok", "xai", "llm", "sdk", "chat"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/supebin921/grok-lite"
+Source = "https://github.com/supebin921/grok-lite"
+
+[project.scripts]
+grok-lite = "grok_lite.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grok_lite*"]
